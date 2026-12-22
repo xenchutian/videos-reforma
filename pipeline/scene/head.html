@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;padding:0;background:#000;overflow:hidden}
+  #wrap{position:relative;width:720px;height:1280px;overflow:hidden}
+  canvas#gl{position:absolute;left:0;top:0;width:720px;height:1280px}
+  #ui{position:absolute;inset:0;pointer-events:none;font-family:'Inter Display','Inter',sans-serif}
+  #series{position:absolute;left:46px;top:192px;font:500 14px 'DejaVu Sans Mono',monospace;letter-spacing:4.5px;color:rgba(220,228,232,.55)}
+  #chip{position:absolute;left:42px;top:221px;height:44px;display:flex;align-items:center;gap:12px;padding:0 20px 0 12px;border-radius:24px;
+        background:rgba(14,24,28,.62);border:1px solid rgba(255,255,255,.10);font:700 17px 'DejaVu Sans Mono',monospace;letter-spacing:2.5px;color:#f1ece4;white-space:nowrap}
+  #chip .dot{width:24px;height:24px;border-radius:50%;background:#f3eee6}
+  #chip .mini{width:6px;height:6px;border-radius:50%;background:#FFB020}
+  #head{position:absolute;left:0;right:0;top:282px;text-align:center}
+  .hl{font-weight:900;font-size:58px;line-height:1.02;letter-spacing:-.5px;text-transform:uppercase;text-shadow:0 3px 18px rgba(0,0,0,.45)}
+  .l1{color:#f7f3ec}.l2{color:#FFB020}
+  .sub{display:inline-block;margin-top:8px;background:#0c1418;color:#f3eee6;font:700 15px 'DejaVu Sans Mono',monospace;letter-spacing:2px;padding:5px 10px;border-radius:4px}
+  #cap{position:absolute;left:50%;top:950px;transform:translateX(-50%);max-width:560px;text-align:center;background:rgba(16,24,28,.86);
+       border-radius:10px;padding:12px 22px 14px;font:700 33px/1.18 'Inter','Inter Display',sans-serif;letter-spacing:-.3px;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+  #cap .w{color:#7f909a}#cap .w.on{color:#ffffff}
+  .tag{position:absolute;transform:translate(-50%,-50%);background:#FFB020;color:#1a1408;font:700 15px 'DejaVu Sans Mono',monospace;letter-spacing:1.5px;
+       padding:6px 10px;border-radius:4px;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+  .tag.dark{background:#0c1418;color:#f3eee6;border:1px solid rgba(255,255,255,.12)}
+  #fade{position:absolute;inset:0;background:#000;pointer-events:none}
+</style>
+<script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js","three/addons/":"../node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<div id="wrap">
+  <canvas id="gl" width="720" height="1280"></canvas>
+  <div id="ui">
+    <div id="series">REFORMA NA PRÁTICA</div>
+    <div id="chip"><div class="dot"></div><div class="mini"></div><span id="chipTxt">O ADIAMENTO</span></div>
+    <div id="head"></div>
+    <div id="tags"></div>
+    <div id="cap"></div>
+  </div>
+  <div id="fade"></div>
+</div>
