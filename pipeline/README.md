@@ -6,7 +6,7 @@ Base de referência: `scene/` é o episódio "4 novidades" (ep14) completo.
 2. Servidor: `cd /home/claude/v3d && nohup python3 -m http.server 8765 --bind 127.0.0.1 &`
 3. Episódio novo em `/home/claude/v3d/epN/` com `voz/ stills/ el/`; copiar head.html, pre.js, room.js, post.js de scene/.
 4. Roteiro ≤ 1200 caracteres (`wc -m`). Estrutura: gancho → funciona assim → pegadinhas → CTA seguir no meio → resumo → "salva e segue".
-5. Voz ElevenLabs: chave em `~/.el/key` (NUNCA commitar). POST /v1/text-to-speech/IKpiSijWzlhOL6uX83EH?output_format=mp3_44100_128, model eleven_v4, stability 0.5, similarity_boost 0.75 → el/orig.mp3.
+5. Voz ElevenLabs: a chave é um *network secret* do ambiente (host api.elevenlabs.io, header xi-api-key) — o proxy injeta sozinho. Chame SEM header xi-api-key (`curl -X POST ... -H 'Content-Type: application/json'`). Se responder 401, pare e avise. Nunca peça nem grave a chave. POST /v1/text-to-speech/IKpiSijWzlhOL6uX83EH?output_format=mp3_44100_128, model eleven_v4, stability 0.5, similarity_boost 0.75 → el/orig.mp3.
 6. faster-whisper small (pt, word_timestamps) → el/words.json; adaptar el14.py (lista P de frases + assert do nº de palavras) → el/voice.wav + voz/timing.json.
 7. worldN.js + timelineN.js no padrão de scene/ (cena 3D contínua, chip, título 2 linhas com 2ª em #FFB020, legendas karaokê, objetos sincronizados, botão seguir). Build: concatena pre+room+world+post+timeline dentro de head.html → index.html.
 8. Stills: `DSF=1.5 PAGE=epN/index.html node ../render.js stills 0 0 30 t1 t2 ...` e conferir enquadramento.
