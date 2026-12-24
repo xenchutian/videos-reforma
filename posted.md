@@ -9,6 +9,7 @@
 - 2026-12-22 09:2x — 4 novidades antes de janeiro (STF manteve data, CBS 10,5%, Seletivo 2/fev, aceite da nota de crédito) — media 18125098172051034
 - 2026-12-22 — story e-book "link na bio" — media 18099710279168892
 - 2026-12-23 08:1x — story e-book "FALTAM 9 DIAS" — media 18064498616558434
+- 2026-12-24 08:1x — story e-book "COBRANÇA COMEÇA EM 1º DE MARÇO" — media 18013363352990316
 - 2026-12-23 09h — Reel NÃO publicado: chave ElevenLabs (~/.el/key) ausente
 
 ## Desempenho (Windsor): temas concretos com números, alívio e checklist performam melhor.
