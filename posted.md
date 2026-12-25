@@ -15,5 +15,6 @@
 
 ## Desempenho (Windsor): temas concretos com números, alívio e checklist performam melhor.
 - 2026-12-23 ~13h — ADIADA: cobrança começa em 1º de março (correção do Reel de 22/12) — media 18061742810583784
+- 2026-12-25 ~15h — Novela do STF: destaque de Dino, julgamento vai ao plenário físico, adiamento segue valendo — media 18125261200984105
 
 ## ATENÇÃO (23/12): em 21/12 o STF (Toffoli) homologou acordo que ADIA a cobrança de CBS, novas alíquotas do IBS e Imposto Seletivo para 1º/03/2027 ("excepcional e improrrogável"); até lá vale o regime de 31/12/2026. O Reel de 22/12 ("STF manteve a data") ficou desatualizado. Contagem regressiva do story agora é até 1º/03/2027. Acordo ainda será analisado pelo plenário do STF.
