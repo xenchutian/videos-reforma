@@ -11,6 +11,7 @@
 - 2026-12-23 08:1x — story e-book "FALTAM 9 DIAS" — media 18064498616558434
 - 2026-12-24 08:1x — story e-book "COBRANÇA COMEÇA EM 1º DE MARÇO" — media 18013363352990316
 - 2026-12-25 08:1x — story e-book "COBRANÇA COMEÇA EM 1º DE MARÇO" — media 18175010236461517 (imagem idêntica à de 24/12, commit 7070e95)
+- 2026-12-26 08:1x — story e-book "COBRANÇA COMEÇA EM 1º DE MARÇO" — media 18108127559395448 (imagem idêntica, commit 115da6a)
 - 2026-12-23 09h — Reel NÃO publicado: chave ElevenLabs (~/.el/key) ausente
 
 ## Desempenho (Windsor): temas concretos com números, alívio e checklist performam melhor.
