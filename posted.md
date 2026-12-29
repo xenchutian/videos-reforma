@@ -22,5 +22,6 @@
 - 2026-12-25 ~15h — Novela do STF: destaque de Dino, julgamento vai ao plenário físico, adiamento segue valendo — media 18125261200984105
 - 2026-12-25 ~20h — Crédito amplo: compras viram crédito; 3 pegadinhas (uso pessoal, imposto pago + nota, prazo 5 anos) — media 18112482571976723
 - 2026-12-26 ~7h20 — Quem paga mais e quem paga menos (estudo Itaú BBA: serviços sobem, alimentos caem) — media 18666014095006304
+- 2026-12-29 ~9h — 1º de janeiro: o que muda e o que não muda (nota com CBS 10,4% e IBS 0,1% em teste; Simples puro sem mudança; IS só em março; sem multa no Programa de Conformidade) — media 17949071631092004
 
 ## ATENÇÃO (23/12): em 21/12 o STF (Toffoli) homologou acordo que ADIA a cobrança de CBS, novas alíquotas do IBS e Imposto Seletivo para 1º/03/2027 ("excepcional e improrrogável"); até lá vale o regime de 31/12/2026. O Reel de 22/12 ("STF manteve a data") ficou desatualizado. Contagem regressiva do story agora é até 1º/03/2027. Acordo ainda será analisado pelo plenário do STF.
