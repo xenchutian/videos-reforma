@@ -15,6 +15,7 @@
 - 2026-12-27 08:1x — story e-book "COBRANÇA COMEÇA EM 1º DE MARÇO" — media 17997772194115658 (commit 739ad83)
 - 2026-12-28 08:1x — story e-book "COBRANÇA COMEÇA EM 1º DE MARÇO" — media 18189828064426300 (commit e75e444)
 - 2026-12-29 08:1x — story e-book "COBRANÇA COMEÇA EM 1º DE MARÇO" — media 18139477639884029 (commit 128a4d6)
+- 2026-12-30 08:1x — story e-book "COBRANÇA COMEÇA EM 1º DE MARÇO" — media 18120906344024455 (imagem igual à de 29/12, publicada do commit d58f525)
 - 2026-12-23 09h — Reel NÃO publicado: chave ElevenLabs (~/.el/key) ausente
 
 ## Desempenho (Windsor): temas concretos com números, alívio e checklist performam melhor.
