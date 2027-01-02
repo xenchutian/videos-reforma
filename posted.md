@@ -18,6 +18,7 @@
 - 2026-12-30 08:1x — story e-book "COBRANÇA COMEÇA EM 1º DE MARÇO" — media 18120906344024455 (imagem igual à de 29/12, publicada do commit d58f525)
 - 2026-12-31 08:1x — story e-book "COBRANÇA COMEÇA EM 1º DE MARÇO" — media 18348330901262665 (imagem igual, publicada do commit e75e444)
 - 2027-01-01 08:1x — story e-book "COBRANÇA COMEÇA EM 1º DE MARÇO" — media 18136546783888685 (imagem igual, publicada do commit 8656ee2)
+- 2027-01-02 08:1x — story e-book "COBRANÇA COMEÇA EM 1º DE MARÇO" — media 18105006362402113 (imagem igual, publicada do commit dfc9db6; data conferida na web: adiamento segue valendo, plenário do STF julga em fevereiro)
 - 2026-12-23 09h — Reel NÃO publicado: chave ElevenLabs (~/.el/key) ausente
 
 ## Desempenho (Windsor): temas concretos com números, alívio e checklist performam melhor.
